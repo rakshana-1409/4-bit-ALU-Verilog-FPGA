@@ -48,14 +48,19 @@ Artix-7 FPGA
 
 Rakshana A
 
-## Hardware Implementation
+## Hardware Implementation and Demonstration
 
-The 4-bit ALU was implemented using the Nexys A7 FPGA development board.
+The 4-bit ALU was implemented on the Digilent Nexys A7 FPGA development board using Verilog HDL.
 
-### FPGA Development Board
+The design was synthesized and implemented using Xilinx Vivado. The FPGA board was used for hardware demonstration of the ALU design.
 
-![Nexys A7 FPGA Board](nexys_a7_board.jpeg)
+### Hardware Setup
 
-*Board:* Digilent Nexys A7
+![Nexys A7 FPGA Hardware Demonstration](nexys_a7_board.jpeg)
 
-*FPGA:* Artix-7
+*FPGA Board:* Digilent Nexys A7
+*FPGA Device:* Artix-7
+*Design Language:* Verilog HDL
+*Development Tool:* Xilinx Vivado
+
+
