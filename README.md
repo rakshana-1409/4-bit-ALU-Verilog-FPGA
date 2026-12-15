@@ -47,3 +47,15 @@ Artix-7 FPGA
 **Author**
 
 Rakshana A
+
+## Hardware Implementation
+
+The 4-bit ALU was implemented using the Nexys A7 FPGA development board.
+
+### FPGA Development Board
+
+![Nexys A7 FPGA Board](nexys_a7_board.jpeg)
+
+*Board:* Digilent Nexys A7
+
+*FPGA:* Artix-7
