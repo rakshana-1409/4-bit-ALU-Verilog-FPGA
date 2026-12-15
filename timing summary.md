@@ -22,4 +22,4 @@ Result
 The timing summary was obtained fron the Vivado implementation report of the 4-bit ALU FPGA design.
 
 ## Timing Summary Screenshot
-![Vivado Timing Summary](timing summary.png)
+![Vivado Timing Summary](timing%20summary.png)
