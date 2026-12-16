@@ -13,7 +13,11 @@ Artix-7 FPGA
 - AND
 - OR
 - XOR
-- Arithmetic operations supported by the design
+- NOT
+- NAND
+- NOR
+- Addition
+- Subtraction
 
 **Tools Used**
 
@@ -32,17 +36,17 @@ Artix-7 FPGA
 
 **Project Structure**
 
-- Verilog_Code
+- src
 - Testbench
-- Simulation_Results
-- FPGA_Implementation
+- Constraints
+- Images
 
 **Project Status**
 
 - Verilog coding: Completed
 - Simulation: Completed
-- FPGA implementation: Add actual status
-- Hardware testing: To be updated
+- FPGA implementation: Completed
+- Hardware testing: Completed
 
 **Author**
 
